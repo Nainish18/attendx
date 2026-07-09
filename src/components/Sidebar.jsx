@@ -6,7 +6,7 @@ import { useApp } from '../context/AppContext'
 import {
   LayoutDashboard, CalendarCheck, BookOpen, Clock,
   BarChart3, Calendar, Settings, ChevronDown,
-  Plus, Trash2, Sun, Moon, Menu, X
+  Plus, Trash2, Sun, Moon, Menu, X ,Wand2
 } from 'lucide-react'
 
 const navItems = [
@@ -17,6 +17,7 @@ const navItems = [
   { icon: BarChart3, label: 'Analytics', path: '/analytics' },
   { icon: Calendar, label: 'Calendar', path: '/calendar' },
   { icon: Settings, label: 'Settings', path: '/settings' },
+  { icon: Wand2, label: 'AI Import', path: '/timetable-import' },
 ]
 
 export default function Sidebar({ user }) {

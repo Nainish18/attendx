@@ -1,4 +1,5 @@
 import { useState, useEffect } from 'react'
+import TimetableImport from './pages/TimetableImport'
 import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-dom'
 import { onAuthStateChanged } from 'firebase/auth'
 import { auth } from './firebase'
@@ -52,6 +53,7 @@ export default function App() {
               <Route path="/analytics" element={<Analytics />} />
               <Route path="/calendar" element={<Calendar />} />
               <Route path="/settings" element={<Settings />} />
+              <Route path="/timetable-import" element={<TimetableImport />} />
             </Routes>
           </main>
         </div>
